@@ -34,6 +34,12 @@ streamline workflows, and support decision-making.
 Hackathon prototype demonstrating AI-assisted
 executive workflows using sample data.
 
+
+## 🔗 Project Portfolio & Demo
+
+- [Project Portfolio & Demo](https://lnkd.in/d9SpMqRc)
+- [Hackathon Project Announcement](https://lnkd.in/p/dMY7wNkj)
+
 ## Developed by
 
 Ibtihal Alghaith
