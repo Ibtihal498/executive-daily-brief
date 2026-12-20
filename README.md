@@ -1,2 +1,41 @@
-# executive-daily-brief
-AI-powered executive support dashboard for daily briefings, meeting preparation, email prioritization, and workflow tracking. Gold Tier at Kanz AI Training Hackathon.
+# Executive Daily Brief
+
+**An Executive Intelligence Dashboard Prototype**
+
+🏆 Gold Tier — Kanz AI Training Hackathon
+July 2026
+
+## Project Overview
+
+An interactive dashboard designed to help executives
+and executive assistants prioritize information,
+streamline workflows, and support decision-making.
+
+## Key Features
+
+- Daily Executive Briefing
+- Meeting Preparation
+- Email Classification & Prioritization
+- Recommended Actions
+- Action Items & Follow-up Tracking
+- Calendar Management
+- Decision Support
+
+## Technologies
+
+- Replit
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+## Project Status
+
+Hackathon prototype demonstrating AI-assisted
+executive workflows using sample data.
+
+## Developed by
+
+Ibtihal Alghaith
+
+[LinkedIn](https://www.linkedin.com/in/ibtihal-saad/)
