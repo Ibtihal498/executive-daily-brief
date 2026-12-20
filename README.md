@@ -21,6 +21,12 @@ streamline workflows, and support decision-making.
 - Calendar Management
 - Decision Support
 
+
+
+## Project Screenshots
+
+### Executive Dashboard
+### Meeting Preparation
 ## Technologies
 
 - Replit
