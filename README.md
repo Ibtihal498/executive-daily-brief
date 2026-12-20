@@ -26,7 +26,13 @@ streamline workflows, and support decision-making.
 ## Project Screenshots
 
 ### Executive Dashboard
+
+![Executive Dashboard](./dashboard-overview.png)
+
 ### Meeting Preparation
+
+![Meeting Preparation](./meeting-preparation.png)
+
 ## Technologies
 
 - Replit
